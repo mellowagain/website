@@ -220,8 +220,8 @@ export default function ComponentShowcasePage() {
                                 title="Pod 042"
                                 tip={
                                     <>
-                                        Tactical support unit. Can hold <strong className="font-medium text-foreground">rich content</strong>{" "}
-                                        like formatting and links.
+                                        Tactical support unit. Can hold{" "}
+                                        <strong className="font-medium text-foreground">rich content</strong> like formatting and links.
                                     </>
                                 }
                             >
