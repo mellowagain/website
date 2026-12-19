@@ -21,9 +21,18 @@ export function Explain({ tip, title, children }: { tip: ReactNode; title?: stri
                     role="button"
                     aria-expanded={open}
                     onClick={() => setOpen((o) => !o)}
-                    className="cursor-help text-foreground/90 underline decoration-foreground/40 decoration-dotted underline-offset-4 outline-none transition-colors hover:text-foreground hover:decoration-foreground/70 focus-visible:decoration-foreground"
+                    className="group/explain cursor-help text-foreground/90 outline-none transition-colors hover:text-foreground"
                 >
-                    {children}
+                    {/* Underline lives on an inner span so it doesn't run under the "?" marker */}
+                    <span className="underline decoration-foreground/60 decoration-dotted decoration-2 underline-offset-4 transition-colors group-hover/explain:decoration-foreground group-focus-visible/explain:decoration-foreground">
+                        {children}
+                    </span>
+                    <sup
+                        className="ml-0.5 font-mono text-[10px] text-muted-foreground transition-colors group-hover/explain:text-foreground group-focus-visible/explain:text-foreground"
+                        aria-hidden="true"
+                    >
+                        ?
+                    </sup>
                 </span>
             </HoverCardTrigger>
             {/* Mirrors NierWindow: muted header bar with bullet, flat border, no shadow */}
