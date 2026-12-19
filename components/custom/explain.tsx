@@ -3,13 +3,6 @@
 import { useState, type ReactNode } from "react";
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "@/components/ui/hover-card";
 
-/**
- * Inline explainer for MDX: hover (desktop), focus (keyboard) or tap (touch) the text to show a popup.
- *
- * Usage in MDX:
- *   <Explain tip="Copy-on-write filesystem">btrfs</Explain>
- *   <Explain title="Nix" tip={<>A purely functional <strong>package manager</strong>.</>}>Nix</Explain>
- */
 export function Explain({ tip, title, children }: { tip: ReactNode; title?: string; children: ReactNode }) {
     const [open, setOpen] = useState(false);
 
@@ -23,7 +16,7 @@ export function Explain({ tip, title, children }: { tip: ReactNode; title?: stri
                     onClick={() => setOpen((o) => !o)}
                     className="group/explain cursor-help text-foreground/90 outline-none transition-colors hover:text-foreground"
                 >
-                    {/* Underline lives on an inner span so it doesn't run under the "?" marker */}
+                    {/* underline only the term, not the ? */}
                     <span className="underline decoration-foreground/60 decoration-dotted decoration-2 underline-offset-4 transition-colors group-hover/explain:decoration-foreground group-focus-visible/explain:decoration-foreground">
                         {children}
                     </span>
@@ -35,7 +28,7 @@ export function Explain({ tip, title, children }: { tip: ReactNode; title?: stri
                     </sup>
                 </span>
             </HoverCardTrigger>
-            {/* Mirrors NierWindow: muted header bar with bullet, flat border, no shadow */}
+            {/* Popup */}
             <HoverCardContent side="top" className="w-72 border-border/30 p-0 shadow-none">
                 {title && (
                     <div className="flex items-center gap-2.5 border-b border-border/30 bg-accent/40 px-3 py-1.5">
