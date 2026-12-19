@@ -23,6 +23,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { Explain } from "@/components/custom/explain";
+
 import Link from "next/link";
 
 export default function ComponentShowcasePage() {
@@ -208,6 +210,25 @@ export default function ComponentShowcasePage() {
                                 </TooltipContent>
                             </Tooltip>
                         </div>
+                    </NierWindow>
+
+                    <NierWindow title="Explainers">
+                        <p className="font-sans text-sm leading-relaxed text-foreground/85">
+                            Inline explainers for MDX posts. Hover, focus or tap a term like{" "}
+                            <Explain tip="A copy-on-write filesystem with snapshots and subvolumes.">btrfs</Explain> for a short note, or{" "}
+                            <Explain
+                                title="Pod 042"
+                                tip={
+                                    <>
+                                        Tactical support unit. Can hold{" "}
+                                        <strong className="font-medium text-foreground">rich content</strong> like formatting and links.
+                                    </>
+                                }
+                            >
+                                this one
+                            </Explain>{" "}
+                            for a titled card.
+                        </p>
                     </NierWindow>
                 </section>
 
