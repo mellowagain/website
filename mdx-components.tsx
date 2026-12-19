@@ -2,6 +2,7 @@ import type { MDXComponents } from "mdx/types";
 import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@/components/ui/table";
 import { Separator } from "@/components/ui/separator";
 import { NierWindow } from "@/components/nier-window";
+import { Explain } from "@/components/custom/explain";
 
 export function useMDXComponents(components: MDXComponents): MDXComponents {
     return {
@@ -108,6 +109,9 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
             </TableHead>
         ),
         td: (props) => <TableCell className="font-sans text-sm text-foreground/85">{props.children}</TableCell>,
+
+        // Custom components
+        Explain,
 
         // Allow overrides
         ...components,
