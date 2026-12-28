@@ -1,0 +1,64 @@
+import { Explain } from "../../components/custom/explain";
+---
+title: "A love letter to my first love, programming"
+date: "2026-12-19"
+summary: "Shakespeare said unspoken grief builds up quietly and causes you to break, so I'm voicing it for the first and last time"
+tags: ["personal", "engineering"]
+---
+
+import MdxLayout from "../components/mdx-layout";
+
+When I was 9 years old, I played a lot of Minecraft. But not the survival or creative kind, I was very much into multiplayer
+servers. A big part of those were minigames such as HiveMC, Hypixel, Mineplex etc. I was always so fascinated with how these
+professional servers had this all set up so I decided to make my own. Back then, all the plugins were hosted on Bukkit and Spigot.
+It was so much fun to configure them and turn my little server into a cohesive, consistent player experience. A big gripe of mine
+at that time though was that even with a lot of customization options in available plugins, it was never as perfect or polished as
+the big Minecraft servers were. So I did what anyone would do in that situation, I made my own plugins. I started with decompiling
+existing plugins I liked using JD-GUI and peeked at their source code. Then I rewrote them fully myself in Eclipse. With more re-typing
+over the years I gradually became better and better and started instead consulting documentation and YouTube videos. I even did my own
+few Minecraft mods and cheating clients.
+
+In Switzerland, the majority of students take an apprenticeship route so I did naturally too. At 15 I sent out countless applications
+to companies but I only went to secondary school
+<Explain tip="Grades 7-9 in Switzerland are split up by tracks, level A being the advanced track, level B being the intermediate track and level C being the basic track">level B</Explain>,
+not the often required level A for software engineer apprenticeships. I did make it far
+in a few places especially because by 15 I had already been programming for 6 years, but it never worked out. I instead took an apprenticeship
+in retail and worked on the sales floor of a local computer store. I hated it. It made me miserable and I couldn't stand working one
+extra day longer there than I had to. So when I finished my apprenticeship and got my
+<Explain tip="After completing a three or four year full-time apprenticeship program, you get this awarded as an attestation / qualification award after passing your finals">federal VET diploma</Explain>
+after 3 years, I immediately went to go do a
+<Explain tip="A supplementary one-year course after finishing your apprenticeship granting exam-free access to Swiss Universities of Applied Sciences">federal vocational baccalaureate</Explain>
+in the Technology, Architecture and Life Sciences track, but I dropped out mid-year. I went back to retail.
+
+I guess that half a year away in full time school made me
+forget how miserable retail was, because when I was back working - this time at a big electronics retailer in a mall - I knew I had to get out.
+I wanted to make my passion, which is programming, into my job. I sent out countless applications to Swiss companies to get a Software Engineering
+position but again, no luck. At that time I browsed a lot of Hacker News, so I took my chances and posted my profile on the "Who wants to be hired"
+thread. It was perfect timing, because it was exactly the time of the post-COVID hiring boom, and I could feel it. Within a month I had a lot of companies
+reach out and I had a lot of interviews, and even managed to land 3 job offers. I settled for Fiberplane, a small startup in Amsterdam.
+
+And it single-handedly changed my life. I was no longer this self-taught kid who just wanted to make software for the games she plays.
+I started collecting experience as a professional software engineer. I did it. I made my passion into my job. I loved every second of it.
+Writing code was so much fun, and it's so much more fun to get paid to do it. Figuring out hard problems, architecting the whole app, building algorithms, designing
+nice and re-usable code with good abstractions, reading documentation, finding solutions to nasty bugs, talking with coworkers about the shared interest and the codebase,
+and getting feedback on my code and thus improving myself.
+
+And that's why I'm writing this blog post. It's my last love letter to programming. In the past year, agentic programming has exploded. I started a new job this
+year in February and from the start went very big on AI at work, where I went from Copilot Chat, to Copilot Agentic mode, to OpenCode, to Claude Code now. And all
+that happened in the span of a few months. Writing code yourself has become a chore almost, you simply prompt the AI and it does it for you. I still do well at work,
+my skills of architecting software and my pattern-recognition of my bad code help immensely. But I miss programming by hand. I miss the dopamine hit of spending
+hours going down the rabbit hole because of a bug and then finally finding a solution. I miss the sense of pride I had when I made a crazy big feature all by
+myself. It's like code has been commoditized.
+
+I've tried writing code by hand in my free time but it just doesn't feel as satisfying anymore knowing Claude could've pumped it out in just a few minutes. I still do it
+sometimes to not let my coding skills rust, but it feels like a chore - just like how studying at school felt. The answer people say is stay curious and I don't think I lost
+my curiosity, in fact there is a whole new curiosity about how the AI works itself and how to make it write even better code for me. But just a few years ago I would've
+written that code by myself and gotten so much more out of it. I don't see software engineering ever changing back to the old way. My passion-turned-job has turned back into just a job
+for me. Or at least partly. And it makes me immensely sad. I will reminisce about the old days, but I won't fall into the trap of being hung up on it.
+After all my job title is Software Engineer, not Computer Programmer. And I couldn't imagine doing anything else, ever.
+
+So this is to say, I loved you, programming. I still do. Thanks for making my life great ever since I was 9.
+
+export default function MDXPage({ children }) {
+    return <MdxLayout>{children}</MdxLayout>
+}
